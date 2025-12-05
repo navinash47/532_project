@@ -1,0 +1,86 @@
+{
+  "dataset_stats": {
+    "total_interactions": 48373586,
+    "unique_users": 1019318,
+    "unique_songs": 384546,
+    "sparsity": 99.9876590017207
+  },
+  "scalability_results": [
+    {
+      "dataset_size": 100000,
+      "users": 89704,
+      "songs": 44022,
+      "train_samples": 79901,
+      "test_samples": 20099,
+      "prep_time": 27.44,
+      "train_time": 17.82,
+      "eval_time": 0.03,
+      "total_time": 45.28
+    },
+    {
+      "dataset_size": 300000,
+      "users": 225966,
+      "songs": 83126,
+      "train_samples": 239843,
+      "test_samples": 60157,
+      "prep_time": 51.75,
+      "train_time": 42.74,
+      "eval_time": 0.02,
+      "total_time": 94.5
+    },
+    {
+      "dataset_size": 500000,
+      "users": 328482,
+      "songs": 107233,
+      "train_samples": 399879,
+      "test_samples": 100121,
+      "prep_time": 54.67,
+      "train_time": 57.44,
+      "eval_time": 0.02,
+      "total_time": 112.13
+    },
+    {
+      "dataset_size": 1000000,
+      "users": 504788,
+      "songs": 146776,
+      "train_samples": 800368,
+      "test_samples": 199632,
+      "prep_time": 61.21,
+      "train_time": 85.05,
+      "eval_time": 0.01,
+      "total_time": 146.28
+    }
+  ],
+  "rank_analysis": [
+    {
+      "rank": 8,
+      "train_time": 75.75,
+      "rmse": 1.1968
+    },
+    {
+      "rank": 16,
+      "train_time": 57.87,
+      "rmse": 1.1973
+    },
+    {
+      "rank": 32,
+      "train_time": 80.82,
+      "rmse": 1.1977
+    },
+    {
+      "rank": 64,
+      "train_time": 206.96,
+      "rmse": 1.1979
+    }
+  ],
+  "final_model": {
+    "rmse": 1.1998217526693196,
+    "training_time": 138.98968863487244,
+    "configuration": {
+      "rank": 32,
+      "regParam": 0.1,
+      "alpha": 40.0,
+      "maxIter": 15
+    }
+  }
+}

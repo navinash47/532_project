@@ -1,0 +1,9 @@
+user_idx,recommendations
+171152,"[Row(song_idx=37, rating=0.014011688530445099), Row(song_idx=141, rating=0.012603973969817162), Row(song_idx=101, rating=0.012509042397141457), Row(song_idx=202, rating=0.010231071151793003), Row(song_idx=171, rating=0.009307564236223698)]"
+102482,"[Row(song_idx=28, rating=0.01946517825126648), Row(song_idx=40, rating=0.017857223749160767), Row(song_idx=109, rating=0.01567472331225872), Row(song_idx=85, rating=0.01562531478703022), Row(song_idx=119, rating=0.014820003882050514)]"
+68614,"[Row(song_idx=3, rating=0.501066267490387), Row(song_idx=4, rating=0.49541613459587097), Row(song_idx=157, rating=0.4000827968120575), Row(song_idx=66, rating=0.3823488652706146), Row(song_idx=62, rating=0.37904617190361023)]"
+9568,"[Row(song_idx=6, rating=0.9152135848999023), Row(song_idx=12, rating=0.8291714787483215), Row(song_idx=122, rating=0.5762783885002136), Row(song_idx=148, rating=0.5320613384246826), Row(song_idx=196, rating=0.5122983455657959)]"
+312578,"[Row(song_idx=27, rating=0.18126152455806732), Row(song_idx=95, rating=0.1516217142343521), Row(song_idx=43, rating=0.1459224373102188), Row(song_idx=113, rating=0.1401526778936386), Row(song_idx=96, rating=0.13398204743862152)]"
+467748,"[Row(song_idx=25, rating=0.021900523453950882), Row(song_idx=70, rating=0.018290219828486443), Row(song_idx=124, rating=0.017184702679514885), Row(song_idx=118, rating=0.016596708446741104), Row(song_idx=139, rating=0.015542852692306042)]"
+1098,"[Row(song_idx=22, rating=0.5761348605155945), Row(song_idx=71, rating=0.47430866956710815), Row(song_idx=20, rating=0.4521293342113495), Row(song_idx=181, rating=0.39370930194854736), Row(song_idx=265, rating=0.3377279043197632)]"
+54378,"[Row(song_idx=37, rating=0.5134574174880981), Row(song_idx=101, rating=0.4315171241760254), Row(song_idx=141, rating=0.3928559124469757), Row(song_idx=171, rating=0.3629322648048401), Row(song_idx=202, rating=0.3533155620098114)]"
